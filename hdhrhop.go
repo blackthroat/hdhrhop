@@ -4,8 +4,16 @@
 // Inspired by udp-proxy-2020 by synfinatic and its contributors:
 // https://github.com/synfinatic/udp-proxy-2020
 //
-// Build in the udp-proxy-2020 module to reuse its gopacket dependency:
-// GOOS=darwin CGO_ENABLED=1 go build -o hdhrhop ./hdhrhop.go
+// The original proof of concept reused the udp-proxy-2020 Go module and its
+// GoPacket dependency. The standalone hdhrhop repository now includes its own
+// go.mod. See README.md for prerequisites and complete build instructions.
+//
+// Build natively on macOS from the hdhrhop repository root:
+// go mod tidy
+// go mod verify
+// CGO_ENABLED=1 go build -trimpath -o hdhrhop ./hdhrhop.go
+//
+// See THIRD_PARTY_NOTICES.md for upstream attribution and license information.
 //
 // hdhrhop does not alter routes, firewall rules, or install a background service.
 package main
