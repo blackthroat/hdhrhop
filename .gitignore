@@ -1,0 +1,19 @@
+/hdhrhop
+/hdhrhop-*
+/dist/
+*.pcap
+*.pcapng
+.DS_Store
+
+# Local or potentially identifying files
+.env
+.env.*
+*.log
+*.pcap*
+*.key
+*.pem
+*.mobileconfig
+*.local
+.local/
+local-config/
+config-backups/
